@@ -1,0 +1,92 @@
+body {
+  background: linear-gradient(135deg,#ffe5d9,#ffcad4,#f4acb7);
+  font-family: "Segoe UI";
+}
+
+.navbar {
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  border-radius: 0 0 20px 20px;
+}
+
+.brand {
+  font-weight: 700;
+  color: #9d8189;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.btn-pink {
+  background: #ffcad4;
+  border: none;
+  color: black;
+}
+
+.btn-pink:hover {
+  background: #f4acb7;
+}
+
+.offcanvas-body a {
+  display: block;
+  text-decoration: none;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  background: #ffe5d9;
+  color: #9d8189;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.offcanvas-body a:hover {
+  background: #ffcad4;
+  transform: translateX(5px);
+  color: #000;
+}
+
+/* ===== CUSTOM ACCORDION ===== */
+
+.custom-accordion {
+  max-width: 600px;
+  margin: auto;
+}
+
+.acc-card {
+  background: #ffe5d9;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.acc-card:hover {
+  transform: translateY(-3px);
+}
+
+.acc-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 15px;
+  border: none;
+  background: #ffcad4;
+  font-weight: 600;
+  color: #5a3e45;
+  cursor: pointer;
+  outline: none;
+}
+
+.acc-btn.collapsed {
+  background: #ffe5d9;
+}
+
+.acc-body {
+  padding: 12px 15px;
+  background: white;
+  font-size: 14px;
+  color: #555;
+}
