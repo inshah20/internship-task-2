@@ -1,3 +1,4 @@
+// Sidebar auto close
 document.querySelectorAll(".offcanvas-body a").forEach(link => {
   link.addEventListener("click", () => {
     const sidebar = document.querySelector(".offcanvas.show");
@@ -7,7 +8,6 @@ document.querySelectorAll(".offcanvas-body a").forEach(link => {
     }
   });
 });
-
 
 // Active page highlight
 const currentPage = window.location.pathname.split("/").pop();
@@ -19,11 +19,10 @@ document.querySelectorAll(".offcanvas-body a").forEach(link => {
   }
 });
 
-
-// Smooth page load animation
+// Smooth fade
 window.addEventListener("load", () => {
   document.body.style.opacity = "0";
-  document.body.style.transition = "0.4s ease";
+  document.body.style.transition = "0.4s";
 
   setTimeout(() => {
     document.body.style.opacity = "1";
